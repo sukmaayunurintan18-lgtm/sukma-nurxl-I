@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=Edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <title>HTML</title>
+  
+  <!-- HTML -->
+  
+
+  <!-- Custom Styles -->
+  <link rel="stylesheet" href="style.css">
+  <style type="text/css" media="all">
+  	/* Hero section */
+  	   .container {
+  	  display: flek;
+  	  max-width: 900px;
+  	  margin: auto;
+  	  background: white;
+  	  border-radius: 10px;
+  	  box-shadow: 0 4px 12px rgba(0,0,0,0,1);
+  	  overflow: hidden;
+     }
+     
+     /* kolom kiri */
+     .kiri {
+     	 flex: 1;
+     	 padding: 30px;
+     	 border-rigth: 1px solid #eee;
+     }
+     
+     .kiri h2 {
+     	 margin-top: 0;
+     	 color: #333;
+     }
+     
+     .sosmed a {
+     	 display: block;
+     	 margin: 10px 0;
+     	 color: #555;
+     	 text-decoration: none;
+     }
+     
+     .sosmed a:hover {
+     	 color: #007Bff;
+     }
+     /* kolom kanan */
+     .kanan {
+     	flex: 1;
+     	padding: 30px;
+     }
+      .kanan h2 {
+      	margin-top: 0;
+      	color: #333;
+      }
+       from {
+       	display: flex;
+       	flex-direction: column;
+       }
+       label {
+       	 margin-top: 10px;
+       	 font-weight: bold;
+       	 font-size: 14px;
+       }
+        input,textarea {
+        	margin-top: 5px;
+        	padding: 10px;
+        	border: 1px solid #ccc;
+      	  border-radius: 6px;
+      	  font-size: 14px;
+        }
+         button {
+         	 margin-top: 15px;
+         	 padding: 10px;
+         	 border: none;
+         	 background: #007BFF;
+         	 color: white;
+         	 font-weight: bold;
+         	 border-radius: 6px;
+         	 cursor: pointer;
+         }
+           button:hover {
+            background: #0056b3;
+           }
+           
+         /* konten */
+          main {
+          	padding: 20px;
+          	text-align: center;
+          }
+          footer {
+          	background: #0d47a1;
+            color: white;
+            text-align: center;
+            padding: 10px;
+            margin-top: 20px;
+          }
+          /* Responsive Hp */
+         @media (max-width: 768px) { .container {
+         	    flex-direction: column;
+         }
+         .kiri {
+         	   border-right: none;
+         	   border-bottom: 1px solid #eee;
+         }
+         }
+         
+             
+         	
+       
+      
+  </style>
+</head>
+
+<body>
+	
+	<header>
+		<h1>SMA Negeri 9 cirebon</h1>
+		<p>selamat datang di website sekolah kami </p>
+	<header>
+		
+		
+	<nav>	
+	 <a href="index.html">home</a>
+	  <a herf="tentang.html">profil</a>
+	  <a href="visi-misi.html"> visi-misi</a>
+	  <a href="eskul.html">Eskul</a>
+	  <a href="kontak.html" style="color:yellow">kontak</a>
+	  </nav>
+	  <main>
+	  	<h1>hubungi kami</h1>
+	  	   <div class="container">
+	  	    <!--kolom kiri-->
+	  	    <div class="kiri">
+	  	    	<h1 style="color:black">kontak kami</h1>
+	  	    	<p style="color:black">silakan hubungi atau ikuti media sosial kami:</p>
+	  	    	<div class=" sosmed">
+	  	    		<a href="#">Telepon: +62 812-3456-7890</a>
+	  	    		<a herf="#"> Email: info@sekolah.com</a>
+	  	    		<a herf="#"> Alamat: jl.merdeka No. 12</a>
+	  	    		<br>
+	  	    		<a herf="#">  Instagram</a>
+	  	    		<a herf="#"> Facebook</a>
+	  	    		<a herf="#">You tube</a>
+	  	    	</div>
+	  	    </div>
+	  	    <!--kolom kanan-->
+	  	    <div class=" kanan">
+	  	    	<h2 style="color:black">kirim pesan</h2>
+	  	    	<from>
+	  	    		<label for="nama">Nama:</label>
+	  	    		<input type="text" ide="nama" name="email" placeholder="Masukan nama">
+	  	    		
+	  	    		<label for="Email">pesan:</label>
+	  	    		<input type=" Email" id="email"name="email" placholder="masukan email">
+	  	    		<label for="pesan"> pesan:</label>
+	  	    		<textareaid="pesan" name="pesan" rows="4" placholder="Tulis pesan ..."></textarea>
+	  	    		
+	  	    		<button type="submit">kirim</button>
+	  	    	</from>
+	  	   	</div>
+	  	  </div>
+	  </main>
+	  
+	  <footer>
+	  	&copy; 2025 SMA Negeri 9 Cirebon
+	  </footer>
+	  
+	 
+	  		
+	     
+	  <script src="main.js"></script>
+</body>
+</html>
